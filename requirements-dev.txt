@@ -1,14 +1,14 @@
 pytest-homeassistant-custom-component==0.13.375
 ruff==0.17.8
 # Needed to load the integration and Home Assistant's Bluetooth components.
-PySwitchbot==3.8.4
+PySwitchbot==3.15.1
 aiousbwatcher==1.1.2
-bleak==3.0.2
+bleak==3.1.0
 bleak-retry-connector==4.7.1
 bluetooth-adapters==2.4.0
-bluetooth-auto-recovery==1.6.4
+bluetooth-auto-recovery==1.7.2
 bluetooth-data-tools==1.29.24
-dbus-fast==5.0.22
-habluetooth==7.1.2
-serialx==1.11.0
+dbus-fast==5.2.0
+habluetooth==10.0.1
+serialx==1.15.1
 pyserial
