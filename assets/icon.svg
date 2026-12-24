@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4FC3F7"/>
+      <stop offset="1" stop-color="#0277BD"/>
+    </linearGradient>
+    <path id="b" d="M246 212 C196 176 178 112 226 80 C276 48 338 84 330 134 C324 172 286 184 270 214 Z" fill="url(#blade)"/>
+    <mask id="cut">
+      <rect width="512" height="512" fill="#fff"/>
+      <circle cx="406" cy="394" r="106" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#cut)">
+    <path d="M204 408 H284 L292 464 H336 A20 20 0 0 1 336 504 H152 A20 20 0 0 1 152 464 H196 Z" fill="#0277BD"/>
+    <circle cx="244" cy="220" r="202" fill="#E1F5FE" stroke="#0288D1" stroke-width="26"/>
+    <g transform="translate(-12 -20)">
+      <use xlink:href="#b"/>
+      <use xlink:href="#b" transform="rotate(120 256 240)"/>
+      <use xlink:href="#b" transform="rotate(240 256 240)"/>
+    </g>
+    <circle cx="244" cy="220" r="34" fill="#fff" stroke="#01579B" stroke-width="14"/>
+  </g>
+  <circle cx="406" cy="394" r="88" fill="#FF9800"/>
+  <path d="M406 346 V442 M358 394 H454" stroke="#fff" stroke-width="28" stroke-linecap="round"/>
+</svg>

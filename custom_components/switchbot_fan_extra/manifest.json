@@ -10,5 +10,5 @@
   "issue_tracker": "https://github.com/jc-23/switchbot-fan-extra/issues",
   "loggers": ["switchbot"],
   "requirements": ["PySwitchbot>=3.8.4"],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

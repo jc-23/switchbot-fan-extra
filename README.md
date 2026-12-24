@@ -1,5 +1,7 @@
 # SwitchBot Circulator Fan Extra
 
+<img src="custom_components/switchbot_fan_extra/brand/icon.png" alt="Fan icon with a plus sign" width="128">
+
 A Home Assistant integration that adds the SwitchBot Circulator Fan controls
 missing from the official
 [SwitchBot Bluetooth integration](https://www.home-assistant.io/integrations/switchbot).
