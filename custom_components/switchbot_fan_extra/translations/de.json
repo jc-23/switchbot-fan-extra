@@ -1,0 +1,78 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Dieser Ventilator ist bereits eingerichtet."
+    },
+    "error": {
+      "invalid_address": "Gib eine Bluetooth-Adresse wie AA:BB:CC:DD:EE:FF ein."
+    },
+    "step": {
+      "user": {
+        "title": "Ventilator auswählen",
+        "description": "Ventilatoren in Bluetooth-Reichweite stehen in der Liste. Fehlt deiner, gib seine Bluetooth-Adresse ein. Du findest sie in der SwitchBot-App in den Geräteinformationen.",
+        "data": {
+          "address": "Ventilator"
+        },
+        "data_description": {
+          "address": "Ein Ventilator aus der Liste oder eine Bluetooth-Adresse."
+        }
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "horizontal_angle": {
+        "name": "Horizontal-Winkel",
+        "state": {
+          "30": "30°",
+          "60": "60°",
+          "90": "90°"
+        }
+      },
+      "night_light": {
+        "name": "Nachtlicht",
+        "state": {
+          "off": "Aus",
+          "soft": "Dim",
+          "bright": "Hell"
+        }
+      },
+      "vertical_angle": {
+        "name": "Vertikal-Winkel",
+        "state": {
+          "30": "30°",
+          "60": "60°",
+          "90": "90°"
+        }
+      }
+    },
+    "switch": {
+      "auto_recenter": {
+        "name": "Auto-Recenter"
+      },
+      "child_lock": {
+        "name": "Kindersicherung"
+      },
+      "display": {
+        "name": "Display"
+      },
+      "sound": {
+        "name": "Tastenton"
+      },
+      "vertical_oscillation": {
+        "name": "Vertikales Schwenken"
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "Der Befehl konnte nicht an den Ventilator gesendet werden: {error}"
+    },
+    "command_rejected": {
+      "message": "Der Ventilator hat den Befehl nicht angenommen."
+    },
+    "not_reachable": {
+      "message": "Der Ventilator {address} ist nicht in Bluetooth-Reichweite oder hat keinen Strom."
+    }
+  }
+}

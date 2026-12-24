@@ -1,0 +1,78 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This fan is already set up."
+    },
+    "error": {
+      "invalid_address": "Enter a Bluetooth address such as AA:BB:CC:DD:EE:FF."
+    },
+    "step": {
+      "user": {
+        "title": "Select your fan",
+        "description": "Fans in Bluetooth range are listed. If yours is missing, enter its Bluetooth address. The SwitchBot app shows it in the device information.",
+        "data": {
+          "address": "Fan"
+        },
+        "data_description": {
+          "address": "A fan from the list, or a Bluetooth address."
+        }
+      }
+    }
+  },
+  "entity": {
+    "select": {
+      "horizontal_angle": {
+        "name": "Horizontal angle",
+        "state": {
+          "30": "30°",
+          "60": "60°",
+          "90": "90°"
+        }
+      },
+      "night_light": {
+        "name": "Night light",
+        "state": {
+          "off": "Off",
+          "soft": "Soft",
+          "bright": "Bright"
+        }
+      },
+      "vertical_angle": {
+        "name": "Vertical angle",
+        "state": {
+          "30": "30°",
+          "60": "60°",
+          "90": "90°"
+        }
+      }
+    },
+    "switch": {
+      "auto_recenter": {
+        "name": "Auto-recenter"
+      },
+      "child_lock": {
+        "name": "Child lock"
+      },
+      "display": {
+        "name": "Display"
+      },
+      "sound": {
+        "name": "Button sound"
+      },
+      "vertical_oscillation": {
+        "name": "Vertical oscillation"
+      }
+    }
+  },
+  "exceptions": {
+    "command_failed": {
+      "message": "The command could not be sent to the fan: {error}"
+    },
+    "command_rejected": {
+      "message": "The fan did not accept the command."
+    },
+    "not_reachable": {
+      "message": "The fan {address} is not in Bluetooth range or has no power."
+    }
+  }
+}

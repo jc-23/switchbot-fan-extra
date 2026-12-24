@@ -1,0 +1,14 @@
+{
+  "domain": "switchbot_fan_extra",
+  "name": "SwitchBot Circulator Fan Extra",
+  "codeowners": ["@jc-23"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/jc-23/switchbot-fan-extra",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/jc-23/switchbot-fan-extra/issues",
+  "loggers": ["switchbot"],
+  "requirements": ["PySwitchbot>=3.8.4"],
+  "version": "1.0.0"
+}

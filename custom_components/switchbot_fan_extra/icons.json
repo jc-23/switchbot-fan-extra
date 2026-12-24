@@ -1,0 +1,16 @@
+{
+  "entity": {
+    "select": {
+      "horizontal_angle": { "default": "mdi:angle-acute" },
+      "night_light": { "default": "mdi:weather-night" },
+      "vertical_angle": { "default": "mdi:angle-acute" }
+    },
+    "switch": {
+      "auto_recenter": { "default": "mdi:restore" },
+      "child_lock": { "default": "mdi:lock" },
+      "display": { "default": "mdi:television-ambient-light" },
+      "sound": { "default": "mdi:volume-high" },
+      "vertical_oscillation": { "default": "mdi:swap-vertical" }
+    }
+  }
+}
